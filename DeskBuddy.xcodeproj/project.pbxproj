@@ -1,0 +1,359 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000012D00000100000001 /* DeskBuddyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001012D00000100000001 /* DeskBuddyApp.swift */; };
+		1A0000022D00000100000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001022D00000100000001 /* AppDelegate.swift */; };
+		1A0000032D00000100000001 /* PetWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001032D00000100000001 /* PetWindowController.swift */; };
+		1A0000042D00000100000001 /* PetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001042D00000100000001 /* PetView.swift */; };
+		1A0000052D00000100000001 /* PetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001052D00000100000001 /* PetState.swift */; };
+		1A0000062D00000100000001 /* FocusTimerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001062D00000100000001 /* FocusTimerManager.swift */; };
+		1A0000072D00000100000001 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001072D00000100000001 /* SettingsStore.swift */; };
+		1A0000082D00000100000001 /* QuickPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001082D00000100000001 /* QuickPanelView.swift */; };
+		1A0000092D00000100000001 /* NotesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0001092D00000100000001 /* NotesManager.swift */; };
+		1A00000A2D00000100000001 /* QuickNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00010A2D00000100000001 /* QuickNoteView.swift */; };
+		1A00000B2D00000100000001 /* BlobBuddyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00010B2D00000100000001 /* BlobBuddyView.swift */; };
+		1A00000C2D00000100000001 /* SproutBuddyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00010C2D00000100000001 /* SproutBuddyView.swift */; };
+		1A00000D2D00000100000001 /* BuddyPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00010D2D00000100000001 /* BuddyPickerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000112D00000100000001 /* DeskBuddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeskBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0001012D00000100000001 /* DeskBuddyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskBuddyApp.swift; sourceTree = "<group>"; };
+		1A0001022D00000100000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1A0001032D00000100000001 /* PetWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetWindowController.swift; sourceTree = "<group>"; };
+		1A0001042D00000100000001 /* PetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetView.swift; sourceTree = "<group>"; };
+		1A0001052D00000100000001 /* PetState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetState.swift; sourceTree = "<group>"; };
+		1A0001062D00000100000001 /* FocusTimerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTimerManager.swift; sourceTree = "<group>"; };
+		1A0001072D00000100000001 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		1A0001082D00000100000001 /* QuickPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickPanelView.swift; sourceTree = "<group>"; };
+		1A0001092D00000100000001 /* NotesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesManager.swift; sourceTree = "<group>"; };
+		1A00010A2D00000100000001 /* QuickNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickNoteView.swift; sourceTree = "<group>"; };
+		1A00010B2D00000100000001 /* BlobBuddyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlobBuddyView.swift; sourceTree = "<group>"; };
+		1A00010C2D00000100000001 /* SproutBuddyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SproutBuddyView.swift; sourceTree = "<group>"; };
+		1A00010D2D00000100000001 /* BuddyPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuddyPickerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000212D00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000312D00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				1A0000412D00000100000001 /* DeskBuddy */,
+				1A0000512D00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000412D00000100000001 /* DeskBuddy */ = {
+			isa = PBXGroup;
+			children = (
+				1A0001012D00000100000001 /* DeskBuddyApp.swift */,
+				1A0001022D00000100000001 /* AppDelegate.swift */,
+				1A0001032D00000100000001 /* PetWindowController.swift */,
+				1A0001042D00000100000001 /* PetView.swift */,
+				1A00010B2D00000100000001 /* BlobBuddyView.swift */,
+				1A00010C2D00000100000001 /* SproutBuddyView.swift */,
+				1A0001052D00000100000001 /* PetState.swift */,
+				1A0001062D00000100000001 /* FocusTimerManager.swift */,
+				1A0001072D00000100000001 /* SettingsStore.swift */,
+				1A0001082D00000100000001 /* QuickPanelView.swift */,
+				1A00010D2D00000100000001 /* BuddyPickerView.swift */,
+				1A0001092D00000100000001 /* NotesManager.swift */,
+				1A00010A2D00000100000001 /* QuickNoteView.swift */,
+			);
+			path = DeskBuddy;
+			sourceTree = "<group>";
+		};
+		1A0000512D00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000112D00000100000001 /* DeskBuddy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000612D00000100000001 /* DeskBuddy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000712D00000100000001 /* Build configuration list for PBXNativeTarget "DeskBuddy" */;
+			buildPhases = (
+				1A0000812D00000100000001 /* Sources */,
+				1A0000212D00000100000001 /* Frameworks */,
+				1A0000912D00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeskBuddy;
+			productName = DeskBuddy;
+			productReference = 1A0000112D00000100000001 /* DeskBuddy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000A12D00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1A0000612D00000100000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A0000B12D00000100000001 /* Build configuration list for PBXProject "DeskBuddy" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000312D00000100000001;
+			productRefGroup = 1A0000512D00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000612D00000100000001 /* DeskBuddy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000912D00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000812D00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000012D00000100000001 /* DeskBuddyApp.swift in Sources */,
+				1A0000022D00000100000001 /* AppDelegate.swift in Sources */,
+				1A0000032D00000100000001 /* PetWindowController.swift in Sources */,
+				1A0000042D00000100000001 /* PetView.swift in Sources */,
+				1A0000052D00000100000001 /* PetState.swift in Sources */,
+				1A0000062D00000100000001 /* FocusTimerManager.swift in Sources */,
+				1A0000072D00000100000001 /* SettingsStore.swift in Sources */,
+				1A0000082D00000100000001 /* QuickPanelView.swift in Sources */,
+				1A0000092D00000100000001 /* NotesManager.swift in Sources */,
+				1A00000A2D00000100000001 /* QuickNoteView.swift in Sources */,
+				1A00000B2D00000100000001 /* BlobBuddyView.swift in Sources */,
+				1A00000C2D00000100000001 /* SproutBuddyView.swift in Sources */,
+				1A00000D2D00000100000001 /* BuddyPickerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A0000C12D00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A0000D12D00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		1A0000E12D00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DeskBuddy;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DeskBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A0000F12D00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DeskBuddy;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DeskBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000B12D00000100000001 /* Build configuration list for PBXProject "DeskBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000C12D00000100000001 /* Debug */,
+				1A0000D12D00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000712D00000100000001 /* Build configuration list for PBXNativeTarget "DeskBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000E12D00000100000001 /* Debug */,
+				1A0000F12D00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000A12D00000100000001 /* Project object */;
+}
